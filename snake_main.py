@@ -178,7 +178,7 @@ def redraw_all(app, canvas):
         canvas.create_text(250,50,text='Velkommen til Snake  ',font=('Times', 30, 'italic bold'),fill='black')
         canvas.create_text(250,90,text='Laget av Synne, 09.10.24',font=('Times', 20, 'italic bold'),fill='black')
         canvas.create_rectangle(50,130,450,300,fill='red',outline='lightblue')
-        canvas.create_text(250,170,text='Trykk "Enter" for å starte, og deretter trykk "i" for å sette igang slangen',
+        canvas.create_text(250,170,text='Trykk "Enter" for å starte',
                            font=('Times', 16, 'italic bold'), width=400, fill='white')
         canvas.create_text(250,250,text='Velg vanskelighetsgrad fra 1-4 ved å trykke på tastaturet',font=('Times', 16, 'italic bold'),fill='white', width=400)
     
