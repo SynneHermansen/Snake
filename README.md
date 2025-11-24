@@ -17,9 +17,15 @@ Highscore: Spillet holder oversikt over highscore lokalt under én kjøring.
 
 **Hvordan Spille**
 Spillet styres utelukkende via tastaturet:
+
 Enter: Starter spillet fra start-skjermen.
+
 Piltaster: Styrer slangens retning (Nord, Sør, Vest, Øst).
+
 P: Setter spillet på pause (pause) og fortsetter fra pause.
+
 S : Starter spillet helt på nytt fra pause-tilstand.
+
 R: Restarter spillet fra gameover-skjermen.
+
 1-4: Velg vanskelighetsgrad/hastighet i start-skjermen.
